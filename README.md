@@ -45,7 +45,7 @@ Dynamic and results-oriented professional with a solid background in [Your Indus
 ---
 
 ## 🌐 Let's Connect
-- [LinkedIn](www.linkedin.com/in/hansraj-pandey-62a8ba374)  
+- [LinkedIn](www.linkedin.com/in/hansraj-pandey)  
 - [Portfolio](https://your-portfolio-link.com)  
 ## Contact
 - Email: [Hansrajpandey22@gmail.com]
